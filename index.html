@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Paita Beats - El Sonido del Futuro</title>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;700&family=Montserrat:wght@300;400;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+    <header class="hero-section">
+        
+        <video autoplay loop muted playsinline class="background-video">
+            <source src="assets/videos/fondo.mp4" type="video/mp4">
+            Tu navegador no soporta el video de fondo.
+        </video>
+        
+        <div class="background-overlay"></div>
+        
+        <nav class="main-nav">
+            <a href="#" class="logo">Paita Beats</a>
+            <div class="nav-links">
+                <a href="#services">Servicios</a>
+                <a href="#music" class="btn-nav-cta">MÚSICA</a> 
+                <a href="#contact">Contacto</a>
+            </div>
+            <button class="menu-toggle">☰</button>
+        </nav>
+
+        <div class="hero-content">
+            <img src="assets/images/logo2.png" alt="Logo Paita Beats" class="hero-logo">
+            <p class="subtitle">DJ & Productor desde Paita</p>
+            <h1>CREANDO MOMENTOS INOLVIDABLES</h1>
+            <p class="tagline">El sonido que define la experiencia de tu evento.</p>
+            <a href="#services" class="btn-cta">VER SERVICIOS</a>
+        </div>
+    </header>
+
+    <main>
+        <section id="services" class="section services-section">
+            <h2>Nuestros Servicios</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <img src="assets/images/1_Eventos_Privados.jpg" alt="Eventos Privados" class="service-img">
+                    <h3>Eventos Privados</h3>
+                    <p>Bodas, cumpleaños y celebraciones con el setlist perfecto.</p>
+                </div>
+                <div class="service-card">
+                    <img src="assets/images/1_Clubes_Vida_Nocturna.jpg" alt="Clubes y Vida Nocturna" class="service-img">
+                    <h3>Clubes y Vida Nocturna</h3>
+                    <p>Residencias y sets en los mejores venues de Perú.</p>
+                </div>
+                <div class="service-card">
+                    <img src="assets/images/1_Produccion_Musical.jpg" alt="Producción Musical" class="service-img">
+                    <h3>Producción Musical</h3>
+                    <p>Remixes, Jingles y producción de temas originales.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="music" class="section music-section">
+            <h2>Últimos Sets y Remixes</h2>
+            <div class="music-player-placeholder">
+                <p>Usa iframes para incrustar tus sets aquí.</p>
+            </div>
+            <a href="#" class="btn-secondary">Escuchar más en SoundCloud</a>
+        </section>
+
+        <section id="contact" class="section contact-section">
+            <h2>¿Listo para el Beat?</h2>
+            <p>Trabajemos juntos. Contáctame para disponibilidad y tarifas.</p>
+            <form class="contact-form" id="booking">
+                <input type="text" placeholder="Tu Nombre" required>
+                <input type="email" placeholder="Tu Email" required>
+                <textarea placeholder="Detalles del Evento/Consulta"></textarea>
+                <button type="submit" class="btn-cta">ENVIAR CONSULTA</button>
+            </form>
+        </section>
+    </main>
+
+    <footer class="main-footer">
+        <div class="social-links">
+            <a href="#">IG</a> | <a href="#">SC</a> | <a href="#">FB</a>
+        </div>
+        <p>&copy; 2025 Paita Beats. Todos los derechos reservados.</p>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
