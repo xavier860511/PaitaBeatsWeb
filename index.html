@@ -20,11 +20,13 @@
         <div class="background-overlay"></div>
         
         <nav class="main-nav">
-            <a href="#" class="logo">Paita Beats</a>
+            <a href="index.html" class="logo">Paita Beats</a>
             <div class="nav-links">
+                <a href="about.html">Sobre Nosotros</a> 
                 <a href="#services">Servicios</a>
-                <a href="#music" class="btn-nav-cta">MÚSICA</a> 
-                <a href="#contact">Contacto</a>
+                <a href="music.html">MÚSICA</a> 
+                <a href="products.html" class="btn-nav-cta">PRODUCTOS</a> 
+                <a href="contact.html">Contacto</a>
             </div>
             <button class="menu-toggle">☰</button>
         </nav>
@@ -39,6 +41,7 @@
     </header>
 
     <main>
+        
         <section id="services" class="section services-section">
             <h2>Nuestros Servicios</h2>
             <div class="services-grid">
@@ -59,25 +62,40 @@
                 </div>
             </div>
         </section>
-
-        <section id="music" class="section music-section">
-            <h2>Últimos Sets y Remixes</h2>
-            <div class="music-player-placeholder">
-                <p>Usa iframes para incrustar tus sets aquí.</p>
+        
+        <section id="testimonials" class="section testimonials-section">
+            <h2 class="neon-title">La Experiencia Paita Beats</h2>
+            <div class="testimonial-grid">
+                <div class="testimonial-card">
+                    <p class="quote">"Su setlist fue perfecto para nuestra boda. ¡La pista no paró un segundo!"</p>
+                    <p class="author">- Karen & Marco G.</p>
+                </div>
+                <div class="testimonial-card">
+                    <p class="quote">"Profesionalismo y energía pura. Siempre es un placer tenerlo en nuestro club."</p>
+                    <p class="author">- Gerencia, Club Vertigo (Lima)</p>
+                </div>
+                <div class="testimonial-card">
+                    <p class="quote">"Me ayudó a producir mi jingle de marca. Calidad de estudio y entrega rápida."</p>
+                    <p class="author">- Roberto V. (Emprendedor)</p>
+                </div>
             </div>
-            <a href="#" class="btn-secondary">Escuchar más en SoundCloud</a>
+            <a href="contact.html" class="btn-secondary">¡Reserva tu evento ahora!</a>
         </section>
 
-        <section id="contact" class="section contact-section">
-            <h2>¿Listo para el Beat?</h2>
-            <p>Trabajemos juntos. Contáctame para disponibilidad y tarifas.</p>
-            <form class="contact-form" id="booking">
-                <input type="text" placeholder="Tu Nombre" required>
-                <input type="email" placeholder="Tu Email" required>
-                <textarea placeholder="Detalles del Evento/Consulta"></textarea>
-                <button type="submit" class="btn-cta">ENVIAR CONSULTA</button>
-            </form>
+        <section id="gallery" class="section gallery-section">
+            <h2>Momentos Inolvidables</h2>
+            <div class="gallery-grid">
+                <img src="https://images.pexels.com/photos/1105666/pexels-photo-1105666.jpeg?auto=compress&cs=tinysrgb&dpr=2&w=1080&h=720" 
+                     alt="DJ Set en vivo" class="gallery-item">
+                <img src="https://images.pexels.com/photos/2240771/pexels-photo-2240771.jpeg?auto=compress&cs=tinysrgb&dpr=2&w=1080&h=720" 
+                     alt="Estudio de producción" class="gallery-item">
+                <img src="https://images.pexels.com/photos/1190297/pexels-photo-1190297.jpeg?auto=compress&cs=tinysrgb&dpr=2&w=1080&h=720" 
+                     alt="Multitud en fiesta con luces" class="gallery-item">
+                <img src="https://images.pexels.com/photos/1763075/pexels-photo-1763075.jpeg?auto=compress&cs=tinysrgb&dpr=2&w=1080&h=720" 
+                     alt="Gente bailando en club" class="gallery-item">
+            </div>
         </section>
+        
     </main>
 
     <footer class="main-footer">
@@ -86,6 +104,10 @@
         </div>
         <p>&copy; 2025 Paita Beats. Todos los derechos reservados.</p>
     </footer>
+
+    <a href="https://wa.me/51957245054" class="whatsapp-float" target="_blank" aria-label="Contactar por WhatsApp">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/WhatsApp.svg/1024px-WhatsApp.svg.png" alt="WhatsApp Icono" class="whatsapp-icon">
+    </a>
 
     <script src="js/main.js"></script>
 </body>

@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Paita Beats - Contacto</title>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;700&family=Montserrat:wght@300;400;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="css/styles.css">
+    <style>
+        .page-header {
+            background-color: var(--color-dark);
+            padding: 120px 0 60px;
+            text-align: center;
+        }
+        .contact-info {
+            max-width: 600px;
+            margin: 40px auto 60px;
+            text-align: center;
+            line-height: 1.8;
+            padding: 0 20px;
+        }
+        .contact-info h3 {
+            color: var(--color-primary);
+            margin-top: 30px;
+            font-size: 1.5rem;
+        }
+        .contact-form button {
+            /* Hereda estilos del .btn-cta */
+            align-self: flex-start;
+            margin-top: 10px;
+        }
+        .contact-form {
+            max-width: 600px;
+            margin: 0 auto;
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+            margin-top: 40px;
+            padding: 0 20px;
+        }
+        
+        .contact-form input[type="text"],
+        .contact-form input[type="email"],
+        .contact-form textarea {
+            padding: 15px;
+            background-color: #222;
+            border: 1px solid #444;
+            color: var(--color-light);
+            font-family: var(--font-body);
+            font-size: 1rem;
+            outline: none;
+        }
+
+        .page-nav {
+            position: fixed;
+            background-color: rgba(18, 18, 18, 0.9);
+            border-bottom: 1px solid #333;
+            top: 0;
+            width: 100%;
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="main-nav page-nav">
+        <a href="index.html" class="logo">Paita Beats</a>
+        <div class="nav-links">
+            <a href="about.html">Sobre Nosotros</a> 
+            <a href="index.html#services">Servicios</a>
+            <a href="music.html">MÚSICA</a> 
+            <a href="products.html" class="btn-nav-cta">PRODUCTOS</a> 
+            <a href="contact.html" style="color:var(--color-primary);">Contacto</a>
+        </div>
+        <button class="menu-toggle">☰</button>
+    </nav>
+    
+    <header class="page-header">
+        <h1>AGENDA TU EVENTO</h1>
+        <p class="subtitle" style="margin-top:10px;">Hablemos de tu Próximo Gran Momento</p>
+    </header>
+
+    <main class="section">
+        <div class="contact-info">
+            <p>Para cotizaciones de eventos (Bodas, Clubes, Fiestas privadas) o consultas sobre producción musical, por favor, rellena el formulario de abajo o contáctame directamente.</p>
+
+            <h3>WhatsApp (Respuesta Rápida)</h3>
+            <p>+51 957 245 054</p>
+            
+            <h3>Email</h3>
+            <p>contacto@paitabeats.com</p>
+        </div>
+
+        <form class="contact-form" action="#" method="POST"> 
+            <h2 class="neon-title" style="text-align:left;">Formulario de Contacto</h2>
+            <input type="text" name="name" placeholder="Tu Nombre Completo" required>
+            <input type="email" name="email" placeholder="Tu Correo Electrónico" required>
+            <input type="text" name="subject" placeholder="Asunto (Ej: Cotización para Boda / Pregunta sobre Jingle)" required>
+            <textarea name="message" rows="6" placeholder="Cuéntame sobre tu evento o proyecto..." required></textarea>
+            <button type="submit" class="btn-cta">ENVIAR MENSAJE</button>
+        </form>
+        
+    </main>
+
+    <footer class="main-footer">
+        <div class="social-links">
+            <a href="#">IG</a> | <a href="#">SC</a> | <a href="#">FB</a>
+        </div>
+        <p>&copy; 2025 Paita Beats. Todos los derechos reservados.</p>
+    </footer>
+
+    <a href="https://wa.me/51957245054" class="whatsapp-float" target="_blank" aria-label="Contactar por WhatsApp">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/WhatsApp.svg/1024px-WhatsApp.svg.png" alt="WhatsApp Icono" class="whatsapp-icon">
+    </a>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

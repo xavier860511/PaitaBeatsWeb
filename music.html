@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Paita Beats - Música y Sets</title>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;700&family=Montserrat:wght@300;400;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="css/styles.css">
+    <style>
+        .page-header {
+            background-image: url('https://images.pexels.com/photos/167635/pexels-photo-167635.jpeg?auto=compress&cs=tinysrgb&dpr=2&w=1080'); /* Imagen de fondo relacionada con audio */
+            background-size: cover;
+            background-position: center;
+            padding: 150px 0 80px;
+            text-align: center;
+            position: relative;
+        }
+        .page-header::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.7); /* Oscurecer imagen */
+        }
+        .page-header h1, .page-header p {
+            position: relative;
+            z-index: 2;
+        }
+
+        .music-table {
+            width: 100%;
+            max-width: 900px;
+            margin: 40px auto;
+            border-collapse: collapse;
+            text-align: left;
+        }
+        .music-table th {
+            color: var(--color-primary);
+            padding: 15px 10px;
+            border-bottom: 2px solid var(--color-primary);
+            text-transform: uppercase;
+            font-size: 0.9rem;
+        }
+        .music-table td {
+            padding: 15px 10px;
+            border-bottom: 1px solid #333;
+            vertical-align: middle;
+        }
+        .track-row {
+            cursor: pointer;
+            transition: background-color 0.2s;
+        }
+        .track-row:hover {
+            background-color: rgba(255, 255, 255, 0.05);
+        }
+        .icon-play-pause {
+            color: var(--color-primary);
+            font-size: 1.2rem;
+            margin-right: 15px;
+            width: 25px;
+            display: inline-block;
+            text-align: center;
+        }
+        .btn-download-cta {
+            background-color: transparent;
+            border: 1px solid var(--color-light);
+            color: var(--color-light);
+            padding: 5px 15px;
+            text-decoration: none;
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            transition: background-color 0.3s;
+        }
+        .btn-download-cta:hover {
+            background-color: var(--color-primary);
+            color: var(--color-dark);
+        }
+
+        /* Embed SoundCloud/Mixcloud */
+        .embed-container {
+            max-width: 900px;
+            margin: 60px auto;
+        }
+        .page-nav {
+            position: fixed;
+            background-color: rgba(18, 18, 18, 0.9);
+            border-bottom: 1px solid #333;
+            top: 0;
+            width: 100%;
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="main-nav page-nav">
+        <a href="index.html" class="logo">Paita Beats</a>
+        <div class="nav-links">
+            <a href="about.html">Sobre Nosotros</a> 
+            <a href="index.html#services">Servicios</a>
+            <a href="music.html" style="color:var(--color-primary);">MÚSICA</a> 
+            <a href="products.html" class="btn-nav-cta">PRODUCTOS</a> 
+            <a href="contact.html">Contacto</a>
+        </div>
+        <button class="menu-toggle">☰</button>
+    </nav>
+    
+    <header class="page-header">
+        <h1>SETS Y PRODUCCIONES</h1>
+        <p class="subtitle" style="margin-top:10px;">El Sonido que te Mueve</p>
+    </header>
+
+    <main class="section">
+        <h2 class="neon-title">Últimos Tracks</h2>
+        
+        <table class="music-table">
+            <thead>
+                <tr>
+                    <th></th>
+                    <th>Título</th>
+                    <th>Género</th>
+                    <th>Año</th>
+                    <th></th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr class="track-row" data-track-id="1">
+                    <td><span class="icon-play-pause">▶</span></td>
+                    <td>128 - Panamericano  & Especial - RONALD MOSCOL</td>
+                    <td>Afro House</td>
+                    <td>2025</td>
+                    <td><a href="#" class="btn-download-cta">Descargar</a></td>
+                    <audio id="audio-1" src="assets/audio/128 - Panamericano  & Especial - RONALD MOSCOL  (USO) - DEMO.wav"></audio>
+                </tr>
+                <tr class="track-row" data-track-id="2">
+                    <td><span class="icon-play-pause">▶</span></td>
+                    <td>128 - Bailalo Roky & especial - RONALD MOSCOL</td>
+                    <td>Tech House</td>
+                    <td>2025</td>
+                    <td><a href="#" class="btn-download-cta">Descargar</a></td>
+                    <audio id="audio-2" src="assets/audio/128 - Bailalo Roky & especial - RONALD MOSCOL (USO) - DEMO.wav"></audio>
+                </tr>
+                <tr class="track-row" data-track-id="3">
+                    <td><span class="icon-play-pause">▶</span></td>
+                    <td>114. Bizarrap & Daddy Yankee - Bzrp Music Sessions #0</td>
+                    <td>Latin Urban</td>
+                    <td>2025</td>
+                    <td><a href="#" class="btn-download-cta">Descargar</a></td>
+                    <audio id="audio-3" src="assets/audio/114. Bizarrap & Daddy Yankee - Bzrp Music Sessions #0 [DreckM!X Clean] - DEMO.wav"></audio>
+                </tr>
+            </tbody>
+        </table>
+
+        <div class="embed-container">
+            <h2 class="neon-title">Último Mix</h2>
+            <iframe width="100%" height="300" scrolling="no" frameborder="no" allow="autoplay" 
+                src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/1792695503&color=%2300ffff&auto_play=false&hide_related=false&show_comments=true&show_user=true&show_reposts=false&show_teaser=true&visual=true">
+            </iframe>
+        </div>
+        
+    </main>
+
+    <footer class="main-footer">
+        <div class="social-links">
+            <a href="#">IG</a> | <a href="#">SC</a> | <a href="#">FB</a>
+        </div>
+        <p>&copy; 2025 Paita Beats. Todos los derechos reservados.</p>
+    </footer>
+
+    <a href="https://wa.me/51957245054" class="whatsapp-float" target="_blank" aria-label="Contactar por WhatsApp">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/WhatsApp.svg/1024px-WhatsApp.svg.png" alt="WhatsApp Icono" class="whatsapp-icon">
+    </a>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
